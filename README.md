@@ -1,10 +1,20 @@
-- 👋 Hi, I’m @bgreen2010
-- 👀 I’m interested in ... getting back into programming full time again.
-- 🌱 I’m currently learning ... javascript again... I am relearning as I have not used it in a while. Learning Node.js as well.
-- 💞️ I’m looking to collaborate on ... I am always doing something with programming. Whether be itgame dev, web dev or just creating little mini php or javascript games.
-- 📫 How to reach me ... Brad Green... 843-485-1724
+# 👋 Hi, I'm Brad Green (@bgreen2010)
 
-<!---
-bgreen2010/bgreen2010 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an indie developer getting back into full‑time programming and rebuilding my workflow after some time away. I work across web development, game development, and small experimental projects that keep my skills sharp.
+
+## 👀 Interests
+I’m always building something — web apps, game prototypes, or little PHP/JavaScript mini‑projects just for fun.
+
+## 🌱 Currently Learning
+Refreshing my JavaScript fundamentals, diving deeper into Node.js, and leveling up my modern development stack.
+
+## 💻 What I Work On
+I bounce between:
+- Web development
+- Game dev experiments
+- Small JS/PHP projects
+- Random ideas that turn into full builds
+
+## 📫 Contact
+Brad Green  
+Phone: 901-302-6856
