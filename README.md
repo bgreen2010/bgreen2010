@@ -1,20 +1,21 @@
-# 👋 Hi, I'm Brad Green (@bgreen2010)
+# 👋 Hi, I'm Mark Green
 
-I'm an indie developer getting back into full‑time programming and rebuilding my workflow after some time away. I work across web development, game development, and small experimental projects that keep my skills sharp.
+I'm a full‑stack web developer with 15+ years of experience building, fixing, and optimizing websites. I specialize in PHP, JavaScript, HTML5, CSS3, WordPress, MySQL, and modern responsive design. I enjoy solving technical challenges, improving workflows, and creating clean, reliable website experiences.
 
 ## 👀 Interests
-I’m always building something — web apps, game prototypes, or little PHP/JavaScript mini‑projects just for fun.
+I’m focused on web development, WordPress builds, custom functionality, and improving site performance, UX, and maintainability. I also enjoy game dev experiments and small JS/PHP projects that keep my skills sharp.
 
 ## 🌱 Currently Learning
-Refreshing my JavaScript fundamentals, diving deeper into Node.js, and leveling up my modern development stack.
+Refreshing modern JavaScript, deepening my Node.js workflow, and exploring AI‑assisted development tools to improve efficiency and problem‑solving.
 
 ## 💻 What I Work On
-I bounce between:
-- Web development
-- Game dev experiments
-- Small JS/PHP projects
-- Random ideas that turn into full builds
+- WordPress development (themes, plugins, builders)
+- PHP and JavaScript functionality
+- Responsive layouts and UI/UX improvements
+- Website troubleshooting, debugging, and optimization
+- API integrations and automation
+- Web app development and custom systems
 
 ## 📫 Contact
-Brad Green  
+Mark Green  
 Phone: 901-302-6856
